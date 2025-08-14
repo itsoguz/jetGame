@@ -112,7 +112,6 @@ void GameWidget::paintGL() {
     }
 
     // Draw bullets
-    painter.fillRect(0, 0, 0, 0, Qt::transparent); // Reset any previous fill
     for (const auto &b : bullets) {
         painter.fillRect(b.x, b.y, BULLET_WIDTH, BULLET_HEIGHT, Qt::yellow);
     }
